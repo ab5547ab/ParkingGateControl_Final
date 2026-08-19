@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <domain-backup>
+        <exclude-path path="cache" />
+        <exclude-path path="code_cache" />
+    </domain-backup>
+</data-extraction-rules>
